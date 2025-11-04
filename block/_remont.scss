@@ -1,0 +1,44 @@
+.magical {
+    display: flex;
+    gap: 20px;
+
+    &_card {
+        width: 349px;
+        height: 328px;
+        box-shadow: 10px 10px 40px 20px #0000001A;
+        text-align: center;
+
+    }
+
+    &_logo-image img {
+        margin-top: 35px;
+        width: 126px;
+        height: 100px;
+    }
+
+    &_title {
+        font-family: "Tinos";
+        font-weight: 400;
+        font-size: 26px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #2C2C2C;
+        padding-top: 5px;
+
+        span {
+            color: #BC9060;
+        }
+    }
+
+    &_text {
+        max-width: 376px;
+        font-family: "Tinos";
+        font-weight: 400;
+        font-size: 26px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #656363;
+        padding-top: 20px;
+    }
+}

@@ -1,0 +1,54 @@
+.visitor {
+    background: #E5E5E5;
+    width: 1351px;
+    height: 550px;
+    margin: 0 auto;
+
+    &_text {
+        padding-top: 104px;
+        width: 920px;
+        margin: 0 auto;
+        text-align: center;
+
+        p {
+            font-family: "Open Sans";
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 25px;
+            letter-spacing: 0%;
+            color: #000000;
+        }
+    }
+
+    &_img {
+        text-align: center;
+        margin-top: 50px;
+
+        img {
+            border-radius: 50%;
+        }
+    }
+
+    &_title {
+        font-family: "Open Sans";
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        margin-top: 16px;
+    }
+
+    &_name {
+        margin-top: 9px;
+        text-align: center;
+        p {
+            font-family: "Open Sans";
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #000000;
+        }
+    }
+}

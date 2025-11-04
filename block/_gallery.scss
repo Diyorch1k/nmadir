@@ -1,0 +1,48 @@
+.gallery {
+    &_title {
+        text-align: center;
+        margin: 100px 60px;
+
+        h2 {
+            font-family: "Tinos";
+            font-weight: 400;
+            font-size: 54px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #000000;
+
+            span {
+                color: #D67E34;
+            }
+        }
+    }
+
+    &_box {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 26px;
+
+        .item {
+            max-width: 540px;
+        }
+    }
+
+
+}
+
+.chefs_images {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer {
+    max-width: 1351px;
+    margin: 0 auto;
+
+    img {
+        margin-top: 100px;
+        width: 1351px;
+        height: 732px;
+    }
+}

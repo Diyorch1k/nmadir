@@ -1,0 +1,66 @@
+.our_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 166px 0;
+
+    .our_left {
+        width: 444px;
+        text-align: center;
+
+        h2 {
+            font-family: "Tinos";
+            font-weight: 400;
+            font-size: 54px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #000000;
+
+            span {
+                color: #D67E35;
+            }
+        }
+
+        p {
+            font-family: Open Sans;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 25px;
+            letter-spacing: 0%;
+            text-align: center;
+            color: #656363;
+            margin-top: 20px;
+        }
+    }
+
+    .our_number {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 39px;
+        gap: 60px;
+
+        .our_card {
+            h3 {
+                font-family: "Open Sans";
+                font-weight: 400;
+                font-size: 40px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #BC9060;
+            }
+
+            h4 {
+                font-family: "Open Sans";
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #000000;
+                margin-top: 13px;
+            }
+        }
+    }
+}

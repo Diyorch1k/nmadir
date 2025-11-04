@@ -1,0 +1,209 @@
+@media (max-width: 1440px) {
+    .nav_menu {
+        display: none;
+    }
+}
+
+@media (max-width: 300px) {
+    .nav_menu {
+        display: block;
+    }
+
+    .container {
+        max-width: 250px;
+    }
+
+    .header {
+        width: 100%;
+        height: 1000px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .header_logo img {
+        width: 24px;
+    }
+
+    .nav_box {
+        max-width: 300px;
+        padding-top: 20px;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .header_info {
+        max-width: 250px;
+        margin: 0 auto;
+        padding-top: 252px;
+    }
+
+    .info_title {
+        font-size: 20px;
+    }
+
+    .info_title span {
+        font-size: 30px;
+        width: 300px;
+    }
+
+    .info_button button {
+        width: 100px;
+        height: 30px;
+        font-size: 8px;
+    }
+
+    .dom_text p {
+        font-size: px;
+    }
+
+    .dom_border {
+        display: none;
+    }
+    .magical {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+        transform: translateX(-34px);
+    }
+
+    .magical_card {
+        width: 250px;
+    }
+    .magical_logo-image img {
+        width: 70px;
+        height: 50px;
+    }
+    .our_box {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .our_left {
+        max-width: 250px;
+    }
+    .our_number {
+        display: flex;
+        flex-direction: column;
+    }
+    .our_right img {
+        width: 250px;
+    }
+    .celebrate {
+        width: 300px;
+    }
+    .celebrate_box {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        
+    }
+    .celebrate_left h2 {
+        font-size: 30px;
+        width: 250px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .celebrate_left p {
+        width: 250px;
+        margin: 0 auto;
+        text-align: center;
+        padding-top: 15px;
+    }
+    .celebrate_right button {
+        width: 150px;
+        height: 40px;
+        font-size: 10px;
+    }
+    .dishes_box {
+        display: flex;
+        flex-direction: column;
+        max-width: 300px;
+    }
+
+    .dishes_title h2{
+        font-size: 30px;
+        align-items: center;
+    }
+    .dishes_left img {
+        width: 300px;
+    }
+    .dishes_text span {
+        display: none;
+    }
+    .dishes_image img {
+        width: 100px;
+    }
+    .dishes_card {
+        padding-top: 50px;
+    }
+
+    .dishes_text p {
+        font-size: 24px;
+        width: 100px;
+    }
+ .bar {
+    width: 300px;
+ }
+ .bar_box {
+    overflow: hidden;
+    overflow-x: scroll;
+ }
+ .bar_card h4 {
+    font-size: 10px;
+}
+ .bar_img img{
+    width: 150px;
+ }
+.visitor {
+    max-width: 300px;
+}
+.visitor_text p {
+    width: 300px;
+    font-size: 10px;
+    transform: translateX(-50px);
+    padding: 10px;
+}
+.gallery_box {
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+.gallery_title {
+    margin: 0 auto;
+    margin-top: 50px;
+    font-size: 24px;
+}
+.gallery_left {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    overflow-y: scroll;
+    height: 200px;
+    gap: 30px;
+}
+.gallery_right {
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+    height: 200px;
+    gap: 30px;
+}
+.item {
+    width: 280px;
+    height: 200px;
+}
+.chefs_images {
+    margin-top: 50px;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.footer img{
+    width: 300px;
+    height: 400px;
+}
+}

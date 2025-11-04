@@ -1,0 +1,113 @@
+.container {
+    max-width: 1130px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.header {
+    background-image: url(../images/hero\ image\ \(1\).png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 800px;
+    width: 1351px;
+    margin: 0 auto;
+}
+
+.nav_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    margin: 50px 0;
+
+    ul {
+        display: flex;
+        justify-content: space-between;
+        gap: 23px;
+    }
+
+    .nav_link {
+        font-family: "Open Sans", sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+    }
+
+    .nav_icon {
+        color: aliceblue;
+        margin: 0 20px;
+    }
+
+    .border {
+        width: 51px;
+        height: 0;
+        border: 1px solid #FFFFFF;
+        rotate: 90deg;
+        margin-left: -30px;
+    }
+}
+
+.phone_box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    .navbar_phone-icon {
+        color: #FFFFFF;
+        margin-top: 5px;
+    }
+
+    .navbar_phone {
+        a {
+            font-family: "Open Sans";
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #FFFFFF;
+        }
+    }
+}
+
+.navbar_phone-text {
+    width: 154px;
+
+    p {
+        font-family: "Open Sans";
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 15px;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+    }
+}
+
+.nav_btn {
+    margin: 0 50px;
+
+    button {
+        width: 157px;
+        height: 47px;
+        background: #FF7400;
+        font-family: "Open Sans";
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+        cursor: pointer;
+        transition: .5s ease;
+    }
+
+    button:hover {
+        background: #FFFFFF;
+        color: #FF7400;
+    }
+}
